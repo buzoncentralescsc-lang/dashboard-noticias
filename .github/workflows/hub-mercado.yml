@@ -1,0 +1,33 @@
+name: Mi Hub mercado
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/hub-mercado.yml'
+      - 'hub-mercado/actualizar.py'
+  schedule:
+    - cron: '25 22 * * 1-5'
+permissions:
+  contents: write
+concurrency:
+  group: hub-mercado
+  cancel-in-progress: false
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install yfinance feedparser requests
+      - run: python hub-mercado/actualizar.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add hub-mercado/datos.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Actualizar mercado Mi Hub"
+          git pull --rebase
+          git push
