@@ -1,43 +1,49 @@
 {
-  "generated_at": "2026-12-04T00:08:31.150119+00:00",
+  "generated_at": "2026-12-04T23:19:41.007588+00:00",
   "market": [
     {
       "ticker": "ACWI",
-      "precio": 153.35000610351562,
+      "precio": 151.3800048828125,
       "moneda": "USD",
-      "fecha": "2026-12-03",
+      "fecha": "2026-12-04",
       "fuente": "Yahoo Finance"
     },
     {
       "ticker": "SPY",
-      "precio": 739.1799926757812,
+      "precio": 728.0800170898438,
       "moneda": "USD",
-      "fecha": "2026-12-03",
+      "fecha": "2026-12-04",
       "fuente": "Yahoo Finance"
     },
     {
       "ticker": "AGG",
-      "precio": 95.2300033569336,
+      "precio": 95.58000183105469,
       "moneda": "USD",
-      "fecha": "2026-12-03",
+      "fecha": "2026-12-04",
       "fuente": "Yahoo Finance"
     },
     {
       "ticker": "IAU",
-      "precio": 70.27999877929688,
+      "precio": 71.12999725341797,
       "moneda": "USD",
-      "fecha": "2026-12-03",
+      "fecha": "2026-12-04",
       "fuente": "Yahoo Finance"
     },
     {
       "ticker": "USD/MXN",
-      "precio": 19.704099655151367,
+      "precio": 19.753000259399414,
       "moneda": "MXN",
       "fecha": "2026-12-04",
       "fuente": "Yahoo Finance"
     }
   ],
   "news": [
+    {
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "date": "2026-12-04",
+      "source": "Reserva Federal",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm"
+    },
     {
       "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
       "date": "2026-12-01",
