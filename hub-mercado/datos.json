@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-07T23:26:54.182386+00:00",
+  "generated_at": "2026-12-08T23:25:26.057549+00:00",
   "market": [
     {
       "ticker": "ACWI",
-      "precio": 149.97999572753906,
+      "precio": 150.69000244140625,
       "moneda": "USD",
-      "fecha": "2026-12-07",
+      "fecha": "2026-12-08",
       "fuente": "Yahoo Finance"
     },
     {
       "ticker": "SPY",
-      "precio": 721.1400146484375,
+      "precio": 724.3599853515625,
       "moneda": "USD",
-      "fecha": "2026-12-07",
+      "fecha": "2026-12-08",
       "fuente": "Yahoo Finance"
     },
     {
       "ticker": "AGG",
-      "precio": 95.62000274658203,
+      "precio": 95.55999755859375,
       "moneda": "USD",
-      "fecha": "2026-12-07",
+      "fecha": "2026-12-08",
       "fuente": "Yahoo Finance"
     },
     {
       "ticker": "IAU",
-      "precio": 71.05000305175781,
+      "precio": 70.69000244140625,
       "moneda": "USD",
-      "fecha": "2026-12-07",
+      "fecha": "2026-12-08",
       "fuente": "Yahoo Finance"
     },
     {
       "ticker": "USD/MXN",
-      "precio": 19.81800079345703,
+      "precio": 19.860000610351562,
       "moneda": "MXN",
-      "fecha": "2026-12-07",
+      "fecha": "2026-12-08",
       "fuente": "Yahoo Finance"
     }
   ],
