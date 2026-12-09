@@ -1,43 +1,55 @@
 {
-  "generated_at": "2026-12-08T23:25:26.057549+00:00",
+  "generated_at": "2026-12-09T23:32:29.302140+00:00",
   "market": [
     {
       "ticker": "ACWI",
-      "precio": 150.69000244140625,
+      "precio": 150.97000122070312,
       "moneda": "USD",
-      "fecha": "2026-12-08",
+      "fecha": "2026-12-09",
       "fuente": "Yahoo Finance"
     },
     {
       "ticker": "SPY",
-      "precio": 724.3599853515625,
+      "precio": 724.75,
       "moneda": "USD",
-      "fecha": "2026-12-08",
+      "fecha": "2026-12-09",
       "fuente": "Yahoo Finance"
     },
     {
       "ticker": "AGG",
-      "precio": 95.55999755859375,
+      "precio": 95.91000366210938,
       "moneda": "USD",
-      "fecha": "2026-12-08",
+      "fecha": "2026-12-09",
       "fuente": "Yahoo Finance"
     },
     {
       "ticker": "IAU",
-      "precio": 70.69000244140625,
+      "precio": 72.30999755859375,
       "moneda": "USD",
-      "fecha": "2026-12-08",
+      "fecha": "2026-12-09",
       "fuente": "Yahoo Finance"
     },
     {
       "ticker": "USD/MXN",
-      "precio": 19.860000610351562,
+      "precio": 19.766300201416016,
       "moneda": "MXN",
-      "fecha": "2026-12-08",
+      "fecha": "2026-12-09",
       "fuente": "Yahoo Finance"
     }
   ],
   "news": [
+    {
+      "title": "Federal Reserve issues FOMC statement",
+      "date": "2026-12-09",
+      "source": "Reserva Federal",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "date": "2026-12-09",
+      "source": "Reserva Federal",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+    },
     {
       "title": "Federal Reserve Board announces approval of application by First Bancorp",
       "date": "2026-12-04",
