@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-09T23:32:29.302140+00:00",
+  "generated_at": "2026-12-10T23:42:22.394320+00:00",
   "market": [
     {
       "ticker": "ACWI",
-      "precio": 150.97000122070312,
+      "precio": 146.4499969482422,
       "moneda": "USD",
-      "fecha": "2026-12-09",
+      "fecha": "2026-12-10",
       "fuente": "Yahoo Finance"
     },
     {
       "ticker": "SPY",
-      "precio": 724.75,
+      "precio": 703.5,
       "moneda": "USD",
-      "fecha": "2026-12-09",
+      "fecha": "2026-12-10",
       "fuente": "Yahoo Finance"
     },
     {
       "ticker": "AGG",
-      "precio": 95.91000366210938,
+      "precio": 96.08999633789062,
       "moneda": "USD",
-      "fecha": "2026-12-09",
+      "fecha": "2026-12-10",
       "fuente": "Yahoo Finance"
     },
     {
       "ticker": "IAU",
-      "precio": 72.30999755859375,
+      "precio": 69.3499984741211,
       "moneda": "USD",
-      "fecha": "2026-12-09",
+      "fecha": "2026-12-10",
       "fuente": "Yahoo Finance"
     },
     {
       "ticker": "USD/MXN",
-      "precio": 19.766300201416016,
+      "precio": 19.993000030517578,
       "moneda": "MXN",
-      "fecha": "2026-12-09",
+      "fecha": "2026-12-10",
       "fuente": "Yahoo Finance"
     }
   ],
@@ -178,6 +178,7 @@
     }
   ],
   "errors": [
-    "Yahoo Finance: 404 Client Error: Not Found for url: https://finance.yahoo.com/news/rssindex"
+    "Yahoo Finance: 404 Client Error: Not Found for url: https://finance.yahoo.com/news/rssindex",
+    "Reserva Federal: 404 Client Error: Not Found for url: https://www.federalreserve.gov/feeds/press_all.xml"
   ]
 }
