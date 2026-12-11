@@ -1,43 +1,55 @@
 {
-  "generated_at": "2026-12-10T23:42:22.394320+00:00",
+  "generated_at": "2026-12-11T23:30:25.816277+00:00",
   "market": [
     {
       "ticker": "ACWI",
-      "precio": 146.4499969482422,
+      "precio": 146.69000244140625,
       "moneda": "USD",
-      "fecha": "2026-12-10",
+      "fecha": "2026-12-11",
       "fuente": "Yahoo Finance"
     },
     {
       "ticker": "SPY",
-      "precio": 703.5,
+      "precio": 705.2899780273438,
       "moneda": "USD",
-      "fecha": "2026-12-10",
+      "fecha": "2026-12-11",
       "fuente": "Yahoo Finance"
     },
     {
       "ticker": "AGG",
-      "precio": 96.08999633789062,
+      "precio": 96.19000244140625,
       "moneda": "USD",
-      "fecha": "2026-12-10",
+      "fecha": "2026-12-11",
       "fuente": "Yahoo Finance"
     },
     {
       "ticker": "IAU",
-      "precio": 69.3499984741211,
+      "precio": 69.87999725341797,
       "moneda": "USD",
-      "fecha": "2026-12-10",
+      "fecha": "2026-12-11",
       "fuente": "Yahoo Finance"
     },
     {
       "ticker": "USD/MXN",
-      "precio": 19.993000030517578,
+      "precio": 19.812999725341797,
       "moneda": "MXN",
-      "fecha": "2026-12-10",
+      "fecha": "2026-12-11",
       "fuente": "Yahoo Finance"
     }
   ],
   "news": [
+    {
+      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "date": "2026-12-11",
+      "source": "Reserva Federal",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm"
+    },
+    {
+      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "date": "2026-12-10",
+      "source": "Reserva Federal",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
+    },
     {
       "title": "Federal Reserve issues FOMC statement",
       "date": "2026-12-09",
@@ -178,7 +190,6 @@
     }
   ],
   "errors": [
-    "Yahoo Finance: 404 Client Error: Not Found for url: https://finance.yahoo.com/news/rssindex",
-    "Reserva Federal: 404 Client Error: Not Found for url: https://www.federalreserve.gov/feeds/press_all.xml"
+    "Yahoo Finance: 404 Client Error: Not Found for url: https://finance.yahoo.com/news/rssindex"
   ]
 }
