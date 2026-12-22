@@ -1,43 +1,49 @@
 {
-  "generated_at": "2026-12-18T22:55:40.818271+00:00",
+  "generated_at": "2026-12-22T03:23:52.184323+00:00",
   "market": [
     {
       "ticker": "ACWI",
-      "precio": 149.00999450683594,
+      "precio": 150.13999938964844,
       "moneda": "USD",
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-21",
       "fuente": "Yahoo Finance"
     },
     {
       "ticker": "SPY",
-      "precio": 727.3900146484375,
+      "precio": 731.47998046875,
       "moneda": "USD",
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-21",
       "fuente": "Yahoo Finance"
     },
     {
       "ticker": "AGG",
-      "precio": 95.54000091552734,
+      "precio": 95.33000183105469,
       "moneda": "USD",
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-21",
       "fuente": "Yahoo Finance"
     },
     {
       "ticker": "IAU",
-      "precio": 68.5,
+      "precio": 67.94999694824219,
       "moneda": "USD",
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-21",
       "fuente": "Yahoo Finance"
     },
     {
       "ticker": "USD/MXN",
-      "precio": 20.107999801635742,
+      "precio": 19.94700050354004,
       "moneda": "MXN",
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-22",
       "fuente": "Yahoo Finance"
     }
   ],
   "news": [
+    {
+      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "date": "2026-12-21",
+      "source": "Reserva Federal",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
+    },
     {
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
       "date": "2026-12-17",
