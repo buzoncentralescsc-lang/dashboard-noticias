@@ -1,43 +1,49 @@
 {
-  "generated_at": "2026-12-29T04:17:16.350526+00:00",
+  "generated_at": "2026-12-30T02:51:04.585117+00:00",
   "market": [
     {
       "ticker": "ACWI",
-      "precio": 151.27999877929688,
+      "precio": 150.89999389648438,
       "moneda": "USD",
-      "fecha": "2026-12-28",
+      "fecha": "2026-12-29",
       "fuente": "Yahoo Finance"
     },
     {
       "ticker": "SPY",
-      "precio": 738.5800170898438,
+      "precio": 736.27001953125,
       "moneda": "USD",
-      "fecha": "2026-12-28",
+      "fecha": "2026-12-29",
       "fuente": "Yahoo Finance"
     },
     {
       "ticker": "AGG",
-      "precio": 95.33999633789062,
+      "precio": 95.23999786376953,
       "moneda": "USD",
-      "fecha": "2026-12-28",
+      "fecha": "2026-12-29",
       "fuente": "Yahoo Finance"
     },
     {
       "ticker": "IAU",
-      "precio": 67.4800033569336,
+      "precio": 66.5,
       "moneda": "USD",
-      "fecha": "2026-12-28",
+      "fecha": "2026-12-29",
       "fuente": "Yahoo Finance"
     },
     {
       "ticker": "USD/MXN",
-      "precio": 19.870519638061523,
+      "precio": 19.943899154663086,
       "moneda": "MXN",
-      "fecha": "2026-12-29",
+      "fecha": "2026-12-30",
       "fuente": "Yahoo Finance"
     }
   ],
   "news": [
+    {
+      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "date": "2026-12-29",
+      "source": "Reserva Federal",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm"
+    },
     {
       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
       "date": "2026-12-21",
