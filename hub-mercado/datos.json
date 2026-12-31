@@ -1,43 +1,49 @@
 {
-  "generated_at": "2026-12-30T02:51:04.585117+00:00",
+  "generated_at": "2026-12-31T02:51:56.598393+00:00",
   "market": [
     {
       "ticker": "ACWI",
-      "precio": 150.89999389648438,
+      "precio": 149.8800048828125,
       "moneda": "USD",
-      "fecha": "2026-12-29",
+      "fecha": "2026-12-30",
       "fuente": "Yahoo Finance"
     },
     {
       "ticker": "SPY",
-      "precio": 736.27001953125,
+      "precio": 729.6099853515625,
       "moneda": "USD",
-      "fecha": "2026-12-29",
+      "fecha": "2026-12-30",
       "fuente": "Yahoo Finance"
     },
     {
       "ticker": "AGG",
-      "precio": 95.23999786376953,
+      "precio": 95.20999908447266,
       "moneda": "USD",
-      "fecha": "2026-12-29",
+      "fecha": "2026-12-30",
       "fuente": "Yahoo Finance"
     },
     {
       "ticker": "IAU",
-      "precio": 66.5,
+      "precio": 66.0999984741211,
       "moneda": "USD",
-      "fecha": "2026-12-29",
+      "fecha": "2026-12-30",
       "fuente": "Yahoo Finance"
     },
     {
       "ticker": "USD/MXN",
-      "precio": 19.943899154663086,
+      "precio": 19.986299514770508,
       "moneda": "MXN",
-      "fecha": "2026-12-30",
+      "fecha": "2026-12-31",
       "fuente": "Yahoo Finance"
     }
   ],
   "news": [
+    {
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "date": "2026-12-30",
+      "source": "Reserva Federal",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+    },
     {
       "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
       "date": "2026-12-29",
